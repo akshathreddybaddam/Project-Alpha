@@ -1,0 +1,28 @@
+# Project-Alpha .gitignore
+# Build output goes in build/ (the Stage 1 build script should write there).
+build/
+
+# Compiler and linker output
+*.o
+*.a
+*.d
+*.elf
+*.bin
+*.map
+*.img
+
+# Logs and debugger history
+*.log
+.gdb_history
+
+# Editor files
+.vscode/
+.idea/
+.cache/
+*.swp
+*~
+
+# Operating system junk
+.DS_Store
+Thumbs.db
+desktop.ini
